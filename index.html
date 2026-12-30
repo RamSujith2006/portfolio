@@ -2213,230 +2213,282 @@ footer {
           </div>
         </article>
 
-        <!-- Card 4: YOLO12 Vehicle Detection -->
+        <!-- Card 4: Cancer Detection Using Deep Learning -->
         <article class="project-card">
           <div class="project-thumb">
-            <svg viewBox="0 0 400 235" preserveAspectRatio="xMidYMid slice" role="img" aria-label="YOLO12 vehicle detection bounding boxes visualization">
+            <svg viewBox="0 0 400 235" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cancer detection deep learning histopathology slide visualization">
               <defs>
-                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="115" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#334155"/>
-                  <stop offset="100%" stop-color="#64748b"/>
-                </linearGradient>
-                <linearGradient id="road" x1="0" y1="100" x2="0" y2="235" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#475569"/>
-                  <stop offset="100%" stop-color="#1e293b"/>
-                </linearGradient>
+                <radialGradient id="cancerBg" cx="60%" cy="48%" r="72%">
+                  <stop offset="0%" stop-color="#4c1238"/>
+                  <stop offset="55%" stop-color="#1d0d30"/>
+                  <stop offset="100%" stop-color="#09071a"/>
+                </radialGradient>
+                <radialGradient id="cancerGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+                  <stop offset="60%" stop-color="#ec4899" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="cancerCell" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#fda4af"/>
+                  <stop offset="55%" stop-color="#e11d48"/>
+                  <stop offset="100%" stop-color="#6b1035"/>
+                </radialGradient>
               </defs>
-              <rect width="400" height="235" fill="url(#sky)"/>
-              <!-- City blocks / Trees -->
-              <rect x="0" y="34" width="54" height="72" fill="#273549"/>
-              <rect x="52" y="54" width="44" height="52" fill="#334155"/>
-              <rect x="304" y="30" width="96" height="76" fill="#273549"/>
-              <rect x="260" y="58" width="48" height="48" fill="#334155"/>
-              <circle cx="102" cy="84" r="22" fill="#1e3a2f"/>
-              <circle cx="290" cy="86" r="20" fill="#1e3a2f"/>
-              <!-- Road -->
-              <polygon points="0,104 400,104 400,235 0,235" fill="url(#road)"/>
-              <line x1="138" y1="104" x2="36" y2="235" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 10" stroke-opacity="0.5"/>
-              <line x1="258" y1="104" x2="366" y2="235" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 10" stroke-opacity="0.5"/>
-              <!-- Car 1 Left (Purple/Dark) -->
-              <rect x="38" y="114" width="76" height="48" rx="10" fill="#4c1d95"/>
-              <polygon points="48,116 104,116 98,100 54,100" fill="#94a3b8"/>
-              <rect x="44" y="142" width="14" height="8" rx="2" fill="#fef08a"/>
-              <rect x="94" y="142" width="14" height="8" rx="2" fill="#fef08a"/>
-              <rect x="42" y="158" width="14" height="10" rx="2" fill="#0f172a"/>
-              <rect x="96" y="158" width="14" height="10" rx="2" fill="#0f172a"/>
-              <!-- Car 2 Center (Blue SUV) -->
-              <rect x="148" y="128" width="106" height="68" rx="12" fill="#0284c7"/>
-              <polygon points="160,130 242,130 232,106 170,106" fill="#bae6fd"/>
-              <rect x="158" y="162" width="22" height="10" rx="3" fill="#fef9c3"/>
-              <rect x="222" y="162" width="22" height="10" rx="3" fill="#fef9c3"/>
-              <rect x="184" y="166" width="34" height="16" rx="3" fill="#0f172a"/>
-              <rect x="154" y="190" width="18" height="13" rx="3" fill="#0f172a"/>
-              <rect x="230" y="190" width="18" height="13" rx="3" fill="#0f172a"/>
-              <!-- Car 3 Right (Yellow) -->
-              <rect x="292" y="110" width="70" height="44" rx="9" fill="#eab308"/>
-              <polygon points="301,112 353,112 347,97 307,97" fill="#cbd5e1"/>
-              <rect x="298" y="136" width="12" height="7" rx="2" fill="#fef9c3"/>
-              <rect x="344" y="136" width="12" height="7" rx="2" fill="#fef9c3"/>
-              <rect x="297" y="150" width="12" height="9" rx="2" fill="#0f172a"/>
-              <rect x="346" y="150" width="12" height="9" rx="2" fill="#0f172a"/>
-              <!-- YOLO Bounding Boxes -->
-              <rect x="28" y="92" width="96" height="82" rx="4" fill="rgba(249,115,22,0.1)" stroke="#f97316" stroke-width="2.6"/>
-              <rect x="28" y="74" width="56" height="18" rx="3" fill="#f97316"/>
-              <text x="56" y="87" text-anchor="middle" fill="#fff" font-size="10" font-family="monospace" font-weight="700">car 0.89</text>
-
-              <rect x="136" y="96" width="130" height="114" rx="4" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="3"/>
-              <rect x="136" y="78" width="60" height="18" rx="3" fill="#0284c7"/>
-              <text x="166" y="91" text-anchor="middle" fill="#fff" font-size="10" font-family="monospace" font-weight="700">suv 0.94</text>
-
-              <rect x="284" y="88" width="86" height="76" rx="4" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="2.6"/>
-              <rect x="284" y="70" width="56" height="18" rx="3" fill="#ca8a04"/>
-              <text x="312" y="83" text-anchor="middle" fill="#fff" font-size="10" font-family="monospace" font-weight="700">car 0.91</text>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3>YOLO12-Based Vehicle Detection</h3>
-            <div class="project-tags">
-              <span>Python</span><span>YOLO12</span><span>Computer Vision</span>
-            </div>
-            <p>A detection system that finds vehicles in images and video using the YOLO12 model.</p>
-            <div class="project-foot">
-              <a class="proj-link" href="https://github.com/RamSujith2006/YOLO12-Based-Vehicle-Detection" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/>
-                </svg>
-                <span>View on GitHub &#x2197;</span>
-              </a>
-              <button type="button" class="proj-details-btn" data-project="yolo12">Details</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 3: Android Malware Detection -->
-        <article class="project-card">
-          <div class="project-thumb">
-            <svg viewBox="0 0 400 235" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Android malware detection shield graphic">
-              <defs>
-                <linearGradient id="andBg" x1="0" y1="0" x2="400" y2="235" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#052e1c"/>
-                  <stop offset="52%" stop-color="#0c2635"/>
-                  <stop offset="100%" stop-color="#0b1128"/>
-                </linearGradient>
-                <linearGradient id="shieldG" x1="210" y1="70" x2="310" y2="195" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#38bdf8"/>
-                  <stop offset="55%" stop-color="#2563eb"/>
-                  <stop offset="100%" stop-color="#1d4ed8"/>
-                </linearGradient>
-              </defs>
-              <rect width="400" height="235" fill="url(#andBg)"/>
-              <!-- Subtle Tech Grid -->
-              <g stroke="rgba(56,189,248,0.09)" stroke-width="1">
-                <line x1="0" y1="45" x2="400" y2="45"/>
-                <line x1="0" y1="90" x2="400" y2="90"/>
-                <line x1="0" y1="135" x2="400" y2="135"/>
-                <line x1="0" y1="180" x2="400" y2="180"/>
+              <rect width="400" height="235" fill="url(#cancerBg)"/>
+              <!-- Microscopy Grid -->
+              <g stroke="rgba(244,114,182,0.08)" stroke-width="1">
+                <line x1="0" y1="47" x2="400" y2="47"/>
+                <line x1="0" y1="94" x2="400" y2="94"/>
+                <line x1="0" y1="141" x2="400" y2="141"/>
+                <line x1="0" y1="188" x2="400" y2="188"/>
                 <line x1="80" y1="0" x2="80" y2="235"/>
                 <line x1="160" y1="0" x2="160" y2="235"/>
                 <line x1="240" y1="0" x2="240" y2="235"/>
                 <line x1="320" y1="0" x2="320" y2="235"/>
               </g>
-              <circle cx="155" cy="118" r="88" fill="rgba(132,204,22,0.12)"/>
-              <circle cx="255" cy="130" r="82" fill="rgba(56,189,248,0.16)"/>
-              <!-- Android Robot -->
-              <g transform="translate(88, 36)">
-                <line x1="42" y1="22" x2="28" y2="4" stroke="#84cc16" stroke-width="5" stroke-linecap="round"/>
-                <line x1="94" y1="22" x2="108" y2="4" stroke="#84cc16" stroke-width="5" stroke-linecap="round"/>
-                <path d="M22 60a46 42 0 0 1 92 0Z" fill="#84cc16"/>
-                <circle cx="48" cy="40" r="5" fill="#062217"/>
-                <circle cx="88" cy="40" r="5" fill="#062217"/>
-                <rect x="22" y="66" width="92" height="72" rx="10" fill="#84cc16"/>
-                <rect x="0" y="68" width="16" height="54" rx="8" fill="#84cc16"/>
-                <rect x="120" y="68" width="16" height="54" rx="8" fill="#84cc16"/>
-                <rect x="42" y="138" width="18" height="32" rx="8" fill="#84cc16"/>
-                <rect x="76" y="138" width="18" height="32" rx="8" fill="#84cc16"/>
+              <!-- Soft ROI Glow -->
+              <circle cx="222" cy="118" r="96" fill="url(#cancerGlow)"/>
+              <!-- Microscope Lens Ring -->
+              <circle cx="222" cy="118" r="78" fill="rgba(26,10,36,0.55)" stroke="rgba(244,114,182,0.38)" stroke-width="2"/>
+              <circle cx="222" cy="118" r="66" fill="none" stroke="rgba(192,132,252,0.22)" stroke-width="1.2" stroke-dasharray="5 6"/>
+              <!-- Surrounding Healthy Cells -->
+              <g fill="rgba(196,181,253,0.28)" stroke="rgba(233,213,255,0.42)" stroke-width="1.2">
+                <circle cx="96" cy="108" r="11"/>
+                <circle cx="118" cy="146" r="14"/>
+                <circle cx="150" cy="68" r="9"/>
+                <circle cx="316" cy="74" r="12"/>
+                <circle cx="332" cy="138" r="15"/>
+                <circle cx="298" cy="184" r="10"/>
+                <circle cx="164" cy="184" r="11"/>
+                <circle cx="82" cy="176" r="8"/>
               </g>
-              <!-- Security Shield -->
-              <path d="M254 68 L314 90 V132 C314 166 287 190 254 202 C221 190 194 166 194 132 V90 Z" fill="url(#shieldG)" stroke="#bae6fd" stroke-width="3"/>
-              <path d="M254 80 L302 98 V131 C302 158 281 178 254 189 Z" fill="rgba(255,255,255,0.16)"/>
-              <path d="M236 135 L249 148 L276 118" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Cell Nuclei Dots -->
+              <g fill="#e9d5ff" opacity="0.65">
+                <circle cx="96" cy="108" r="3.5"/>
+                <circle cx="118" cy="146" r="4.5"/>
+                <circle cx="316" cy="74" r="3.5"/>
+                <circle cx="332" cy="138" r="5"/>
+                <circle cx="298" cy="184" r="3"/>
+                <circle cx="164" cy="184" r="3.5"/>
+              </g>
+              <!-- Tissue Cluster Inside ROI -->
+              <g>
+                <circle cx="204" cy="106" r="20" fill="url(#cancerCell)" opacity="0.95"/>
+                <circle cx="236" cy="96" r="16" fill="url(#cancerCell)" opacity="0.88"/>
+                <circle cx="244" cy="130" r="21" fill="url(#cancerCell)" opacity="0.95"/>
+                <circle cx="206" cy="138" r="15" fill="url(#cancerCell)" opacity="0.86"/>
+                <circle cx="222" cy="116" r="18" fill="#fb7185" opacity="0.45"/>
+                <!-- Cell Nuclei Highlights -->
+                <circle cx="201" cy="104" r="5.5" fill="#4c0519" opacity="0.55"/>
+                <circle cx="236" cy="95" r="4.5" fill="#4c0519" opacity="0.55"/>
+                <circle cx="246" cy="130" r="6" fill="#4c0519" opacity="0.55"/>
+                <circle cx="206" cy="138" r="4" fill="#4c0519" opacity="0.55"/>
+              </g>
+              <!-- AI Detection ROI Brackets -->
+              <g fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round">
+                <path d="M174 84 V68 H190"/>
+                <path d="M254 68 H270 V84"/>
+                <path d="M174 152 V168 H190"/>
+                <path d="M254 168 H270 V152"/>
+              </g>
+              <rect x="174" y="68" width="96" height="100" fill="rgba(56,189,248,0.06)" stroke="rgba(56,189,248,0.35)" stroke-width="1" stroke-dasharray="4 4"/>
+              <!-- HUD Pills -->
+              <rect x="16" y="16" width="128" height="28" rx="14" fill="rgba(12,8,30,0.86)" stroke="rgba(244,114,182,0.45)"/>
+              <circle cx="31" cy="30" r="4.5" fill="#f43f5e"/>
+              <text x="43" y="34" fill="#f8fafc" font-size="10" font-family="sans-serif" font-weight="700">Deep Learning</text>
+              <rect x="16" y="192" width="124" height="26" rx="13" fill="rgba(12,8,30,0.86)" stroke="rgba(56,189,248,0.4)"/>
+              <text x="78" y="209" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-family="sans-serif" font-weight="600">Medical Imaging</text>
             </svg>
           </div>
           <div class="project-body">
-            <h3>Android Malware Detection</h3>
+            <h3>Cancer Detection Using Deep Learning</h3>
             <div class="project-tags">
-              <span>Python</span><span>Machine Learning</span>
+              <span>Python</span><span>Deep Learning</span><span>Medical Imaging</span>
             </div>
-            <p>A machine learning system that flags malicious Android apps, from data prep to evaluation.</p>
+            <p>A deep learning project that analyzes cancer-related image data to develop an automated image classification system using machine learning techniques.</p>
             <div class="project-foot">
-              <a class="proj-link" href="https://github.com/RamSujith2006/Android-malware-detection" target="_blank" rel="noopener">
+              <a class="proj-link" href="https://github.com/RamSujith2006/Cancer_Detection" target="_blank" rel="noopener">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/>
                 </svg>
                 <span>View on GitHub &#x2197;</span>
               </a>
-              <button type="button" class="proj-details-btn" data-project="malware">Details</button>
+              <button type="button" class="proj-details-btn" data-project="cancer-detection">Details</button>
             </div>
           </div>
         </article>
 
-        <!-- Card 4: COVID-19 Dataset Analysis -->
+        <!-- Card 5: Alzheimer's Disease Detection -->
         <article class="project-card">
           <div class="project-thumb">
-            <svg viewBox="0 0 400 235" preserveAspectRatio="xMidYMid slice" role="img" aria-label="COVID-19 dataset analysis visualization">
+            <svg viewBox="0 0 400 235" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Brain MRI scan with Grad-CAM heatmap visualization">
               <defs>
-                <radialGradient id="covBg" cx="56%" cy="42%" r="72%">
-                  <stop offset="0%" stop-color="#7f1d3a"/>
-                  <stop offset="52%" stop-color="#2e1036"/>
-                  <stop offset="100%" stop-color="#0e0a24"/>
+                <radialGradient id="mriBg" cx="50%" cy="48%" r="72%">
+                  <stop offset="0%" stop-color="#13294b"/>
+                  <stop offset="55%" stop-color="#0a162e"/>
+                  <stop offset="100%" stop-color="#050814"/>
                 </radialGradient>
-                <radialGradient id="vCore" cx="35%" cy="35%" r="65%">
-                  <stop offset="0%" stop-color="#fda4af"/>
-                  <stop offset="45%" stop-color="#e11d48"/>
-                  <stop offset="100%" stop-color="#4c0519"/>
+                <radialGradient id="gradCam" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ef4444" stop-opacity="0.92"/>
+                  <stop offset="35%" stop-color="#f97316" stop-opacity="0.72"/>
+                  <stop offset="62%" stop-color="#facc15" stop-opacity="0.38"/>
+                  <stop offset="85%" stop-color="#22c55e" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
                 </radialGradient>
+                <linearGradient id="mriScale" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ef4444"/>
+                  <stop offset="33%" stop-color="#f97316"/>
+                  <stop offset="62%" stop-color="#facc15"/>
+                  <stop offset="82%" stop-color="#22c55e"/>
+                  <stop offset="100%" stop-color="#2563eb"/>
+                </linearGradient>
               </defs>
-              <rect width="400" height="235" fill="url(#covBg)"/>
-              <!-- Subtle Analytics Chart Overlay -->
-              <g opacity="0.55">
-                <path d="M0 198 L58 176 L112 184 L168 142 L222 154 L288 106 L342 122 L400 84" fill="none" stroke="#f9a8d4" stroke-width="2"/>
-                <path d="M0 212 L58 190 L112 198 L168 158 L222 168 L288 124 L342 140 L400 104 L400 235 L0 235 Z" fill="rgba(244,63,94,0.12)"/>
-                <rect x="34" y="196" width="12" height="39" rx="2" fill="rgba(255,255,255,0.12)"/>
-                <rect x="64" y="182" width="12" height="53" rx="2" fill="rgba(255,255,255,0.12)"/>
-                <rect x="94" y="170" width="12" height="65" rx="2" fill="rgba(255,255,255,0.12)"/>
-                <rect x="124" y="186" width="12" height="49" rx="2" fill="rgba(255,255,255,0.12)"/>
+              <rect width="400" height="235" fill="url(#mriBg)"/>
+              <!-- Scan Crosshair & Grid -->
+              <g stroke="rgba(56,189,248,0.1)" stroke-width="1">
+                <line x1="200" y1="0" x2="200" y2="235" stroke-dasharray="4 5"/>
+                <line x1="0" y1="118" x2="400" y2="118" stroke-dasharray="4 5"/>
+                <circle cx="200" cy="118" r="88" fill="none" stroke="rgba(148,163,184,0.14)"/>
               </g>
-              <!-- Background Small Virus Particles -->
-              <g opacity="0.65">
-                <circle cx="72" cy="72" r="22" fill="url(#vCore)"/>
-                <circle cx="322" cy="176" r="26" fill="url(#vCore)"/>
-                <circle cx="144" cy="172" r="14" fill="url(#vCore)"/>
-                <circle cx="352" cy="54" r="15" fill="url(#vCore)"/>
+              <!-- Outer Skull Ring -->
+              <ellipse cx="200" cy="118" rx="68" ry="82" fill="#0f172a" stroke="#64748b" stroke-width="3" stroke-opacity="0.55"/>
+              <!-- Left Hemisphere -->
+              <path d="M196 46 C160 46 142 74 140 118 C138 160 160 190 196 190 C197 156 197 80 196 46 Z" fill="#334155" stroke="#94a3b8" stroke-width="1.6"/>
+              <!-- Right Hemisphere -->
+              <path d="M204 46 C240 46 258 74 260 118 C262 160 240 190 204 190 C203 156 203 80 204 46 Z" fill="#334155" stroke="#94a3b8" stroke-width="1.6"/>
+              <!-- Cortical Folds (Gyri) -->
+              <g fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
+                <path d="M188 64 Q166 66 160 86"/>
+                <path d="M186 92 Q156 96 154 118"/>
+                <path d="M186 124 Q158 130 156 150"/>
+                <path d="M188 158 Q168 162 166 176"/>
+                <path d="M212 64 Q234 66 240 86"/>
+                <path d="M214 92 Q244 96 246 118"/>
+                <path d="M214 124 Q242 130 244 150"/>
+                <path d="M212 158 Q232 162 234 176"/>
               </g>
-              <!-- Main Stylized Virus Sphere -->
-              <g transform="translate(230, 108)">
-                <g stroke="#fb7185" stroke-width="5" stroke-linecap="round">
-                  <line x1="0" y1="-52" x2="0" y2="-70"/>
-                  <line x1="36" y1="-36" x2="50" y2="-50"/>
-                  <line x1="52" y1="0" x2="70" y2="0"/>
-                  <line x1="36" y1="36" x2="50" y2="50"/>
-                  <line x1="0" y1="52" x2="0" y2="70"/>
-                  <line x1="-36" y1="36" x2="-50" y2="50"/>
-                  <line x1="-52" y1="0" x2="-70" y2="0"/>
-                  <line x1="-36" y1="-36" x2="-50" y2="-50"/>
-                </g>
-                <g fill="#f43f5e">
-                  <circle cx="0" cy="-72" r="8"/>
-                  <circle cx="52" cy="-52" r="8"/>
-                  <circle cx="72" cy="0" r="8"/>
-                  <circle cx="52" cy="52" r="8"/>
-                  <circle cx="0" cy="72" r="8"/>
-                  <circle cx="-52" cy="52" r="8"/>
-                  <circle cx="-72" cy="0" r="8"/>
-                  <circle cx="-52" cy="-52" r="8"/>
-                </g>
-                <circle r="52" fill="url(#vCore)"/>
-                <circle cx="-16" cy="-14" r="7" fill="rgba(255,228,230,0.45)"/>
-                <circle cx="14" cy="-22" r="5" fill="rgba(255,228,230,0.35)"/>
-                <circle cx="20" cy="14" r="8" fill="rgba(136,19,55,0.45)"/>
-                <circle cx="-8" cy="22" r="6" fill="rgba(136,19,55,0.4)"/>
-              </g>
+              <!-- Center Ventricles -->
+              <path d="M193 98 C184 108 184 128 194 136 C197 124 197 110 193 98 Z" fill="#0f172a"/>
+              <path d="M207 98 C216 108 216 128 206 136 C203 124 203 110 207 98 Z" fill="#0f172a"/>
+              <!-- Grad-CAM Heatmap Overlays -->
+              <circle cx="174" cy="126" r="34" fill="url(#gradCam)"/>
+              <circle cx="226" cy="126" r="34" fill="url(#gradCam)"/>
+              <circle cx="200" cy="108" r="24" fill="url(#gradCam)" opacity="0.55"/>
+              <!-- Color Scale Legend Bar -->
+              <rect x="364" y="64" width="10" height="108" rx="5" fill="url(#mriScale)" stroke="rgba(255,255,255,0.22)"/>
+              <text x="369" y="56" text-anchor="middle" fill="#cbd5e1" font-size="8" font-family="sans-serif" font-weight="600">High</text>
+              <text x="369" y="185" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="sans-serif" font-weight="600">Low</text>
+              <!-- HUD Pills -->
+              <rect x="16" y="16" width="132" height="28" rx="14" fill="rgba(8,14,34,0.86)" stroke="rgba(56,189,248,0.45)"/>
+              <circle cx="31" cy="30" r="4.5" fill="#38bdf8"/>
+              <text x="43" y="34" fill="#f8fafc" font-size="10" font-family="sans-serif" font-weight="700">MRI &middot; DenseNet121</text>
+              <rect x="16" y="192" width="128" height="26" rx="13" fill="rgba(8,14,34,0.86)" stroke="rgba(249,115,22,0.45)"/>
+              <text x="80" y="209" text-anchor="middle" fill="#fed7aa" font-size="9.5" font-family="sans-serif" font-weight="600">Grad-CAM Heatmap</text>
             </svg>
           </div>
           <div class="project-body">
-            <h3>COVID-19 Dataset Analysis</h3>
+            <h3>Alzheimer's Disease Detection</h3>
             <div class="project-tags">
-              <span>Python</span><span>Data Analysis</span>
+              <span>Python</span><span>TensorFlow</span><span>DenseNet121</span><span>Grad-CAM</span>
             </div>
-            <p>Cleaning and exploring a COVID-19 dataset to find trends and insights.</p>
+            <p>A deep learning system that analyzes brain MRI images using DenseNet121 to classify Alzheimer's disease stages, with model evaluation and Grad-CAM visualization.</p>
             <div class="project-foot">
-              <a class="proj-link" href="https://github.com/RamSujith2006/covid-19-dataset" target="_blank" rel="noopener">
+              <a class="proj-link" href="https://github.com/RamSujith2006/Alzheimers" target="_blank" rel="noopener">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/>
                 </svg>
                 <span>View on GitHub &#x2197;</span>
               </a>
-              <button type="button" class="proj-details-btn" data-project="covid19">Details</button>
+              <button type="button" class="proj-details-btn" data-project="alzheimers">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Wi-Fi 7 Network Performance Analysis -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <svg viewBox="0 0 400 235" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Wi-Fi 7 wireless network signal waves and performance chart">
+              <defs>
+                <linearGradient id="wifiBg" x1="0" y1="0" x2="400" y2="235" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#072238"/>
+                  <stop offset="52%" stop-color="#0d183b"/>
+                  <stop offset="100%" stop-color="#090720"/>
+                </linearGradient>
+                <linearGradient id="wifiWave" x1="120" y1="40" x2="280" y2="140" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="55%" stop-color="#818cf8"/>
+                  <stop offset="100%" stop-color="#c084fc"/>
+                </linearGradient>
+                <linearGradient id="wifiArea" x1="0" y1="120" x2="0" y2="235" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="235" fill="url(#wifiBg)"/>
+              <!-- Background Subtle Grid -->
+              <g stroke="rgba(56,189,248,0.08)" stroke-width="1">
+                <line x1="0" y1="58" x2="400" y2="58"/>
+                <line x1="0" y1="116" x2="400" y2="116"/>
+                <line x1="0" y1="174" x2="400" y2="174"/>
+                <line x1="100" y1="0" x2="100" y2="235"/>
+                <line x1="200" y1="0" x2="200" y2="235"/>
+                <line x1="300" y1="0" x2="300" y2="235"/>
+              </g>
+              <!-- Signal Arcs Radiating From Mesh Node -->
+              <g fill="none" stroke="url(#wifiWave)" stroke-linecap="round">
+                <circle cx="200" cy="108" r="28" stroke-width="2.5" opacity="0.9"/>
+                <circle cx="200" cy="108" r="52" stroke-width="2" opacity="0.62" stroke-dasharray="18 8"/>
+                <circle cx="200" cy="108" r="78" stroke-width="1.6" opacity="0.38"/>
+                <circle cx="200" cy="108" r="106" stroke-width="1.2" opacity="0.2" stroke-dasharray="8 10"/>
+              </g>
+              <!-- Analytics Bars Behind Trend Line -->
+              <g fill="rgba(129,140,248,0.22)">
+                <rect x="28" y="196" width="16" height="39" rx="3"/>
+                <rect x="64" y="182" width="16" height="53" rx="3"/>
+                <rect x="100" y="188" width="16" height="47" rx="3"/>
+                <rect x="284" y="172" width="16" height="63" rx="3"/>
+                <rect x="320" y="158" width="16" height="77" rx="3"/>
+                <rect x="356" y="144" width="16" height="91" rx="3"/>
+              </g>
+              <!-- Performance Trend Lines -->
+              <path d="M0 212 L52 194 L108 200 L166 170 L226 176 L288 148 L342 154 L400 122 L400 235 L0 235 Z" fill="url(#wifiArea)"/>
+              <path d="M0 212 L52 194 L108 200 L166 170 L226 176 L288 148 L342 154 L400 122" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M0 222 L66 206 L132 196 L198 184 L264 166 L330 144 L400 138" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" opacity="0.88"/>
+              <!-- Trend Nodes -->
+              <g fill="#e0f2fe" stroke="#0284c7" stroke-width="2">
+                <circle cx="166" cy="170" r="4"/>
+                <circle cx="288" cy="148" r="4"/>
+                <circle cx="342" cy="154" r="4"/>
+              </g>
+              <!-- Central Wi-Fi 7 Mesh Node -->
+              <rect x="172" y="80" width="56" height="56" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="2.4"/>
+              <g fill="none" stroke="#e0f2fe" stroke-width="2.6" stroke-linecap="round">
+                <path d="M184 102 a22 22 0 0 1 32 0"/>
+                <path d="M190 109 a14 14 0 0 1 20 0"/>
+                <circle cx="200" cy="117" r="2.8" fill="#38bdf8" stroke="none"/>
+              </g>
+              <!-- HUD Pills -->
+              <rect x="16" y="16" width="118" height="28" rx="14" fill="rgba(7,14,34,0.86)" stroke="rgba(56,189,248,0.45)"/>
+              <circle cx="31" cy="30" r="4.5" fill="#22c55e"/>
+              <text x="43" y="34" fill="#f8fafc" font-size="10" font-family="sans-serif" font-weight="700">Wi-Fi 7 Analysis</text>
+              <rect x="266" y="16" width="118" height="28" rx="14" fill="rgba(7,14,34,0.86)" stroke="rgba(192,132,252,0.42)"/>
+              <text x="325" y="34" text-anchor="middle" fill="#e9d5ff" font-size="9.5" font-family="sans-serif" font-weight="700">ML &amp; Data Insights</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Wi-Fi 7 Network Performance Analysis</h3>
+            <div class="project-tags">
+              <span>Python</span><span>Machine Learning</span><span>Data Analysis</span>
+            </div>
+            <p>A data analysis project that explores Wi-Fi 7 network datasets to study wireless network performance, identify patterns, and generate meaningful insights.</p>
+            <div class="project-foot">
+              <a class="proj-link" href="https://github.com/RamSujith2006/Wifi" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/>
+                </svg>
+                <span>View on GitHub &#x2197;</span>
+              </a>
+              <button type="button" class="proj-details-btn" data-project="wifi7">Details</button>
             </div>
           </div>
         </article>
@@ -2702,26 +2754,26 @@ footer {
 
             <div class="rs-proj">
               <div class="rs-proj-head">
-                <strong>YOLO12-Based Vehicle Detection</strong>
-                <a href="https://github.com/RamSujith2006/YOLO12-Based-Vehicle-Detection" target="_blank" rel="noopener">GitHub Repo</a>
+                <strong>Cancer Detection Using Deep Learning</strong>
+                <a href="https://github.com/RamSujith2006/Cancer_Detection" target="_blank" rel="noopener">GitHub Repo</a>
               </div>
-              <p>Computer vision system detecting vehicles in images and video streams using Python and YOLO12.</p>
+              <p>Deep learning project analyzing cancer-related medical image data to build an automated image classification system using Python.</p>
             </div>
 
             <div class="rs-proj">
               <div class="rs-proj-head">
-                <strong>Android Malware Detection</strong>
-                <a href="https://github.com/RamSujith2006/Android-malware-detection" target="_blank" rel="noopener">GitHub Repo</a>
+                <strong>Alzheimer's Disease Detection</strong>
+                <a href="https://github.com/RamSujith2006/Alzheimers" target="_blank" rel="noopener">GitHub Repo</a>
               </div>
-              <p>End-to-end Python machine learning pipeline flagging malicious Android apps, from data prep to model evaluation.</p>
+              <p>Deep learning system using TensorFlow and DenseNet121 to classify Alzheimer's disease stages from brain MRI images, with model evaluation and Grad-CAM visualization.</p>
             </div>
 
             <div class="rs-proj">
               <div class="rs-proj-head">
-                <strong>COVID-19 Dataset Analysis</strong>
-                <a href="https://github.com/RamSujith2006/covid-19-dataset" target="_blank" rel="noopener">GitHub Repo</a>
+                <strong>Wi-Fi 7 Network Performance Analysis</strong>
+                <a href="https://github.com/RamSujith2006/Wifi" target="_blank" rel="noopener">GitHub Repo</a>
               </div>
-              <p>Cleaned and explored COVID-19 dataset using Python data analysis to identify key trends and insights.</p>
+              <p>Data analysis and machine learning project exploring Wi-Fi 7 network datasets to study wireless performance, identify patterns, and generate insights.</p>
             </div>
           </div>
         </div>
@@ -2907,40 +2959,42 @@ footer {
       link: "https://ludo-party-11f0.onrender.com/",
       linkLabel: "Visit Live Demo"
     },
-    yolo12: {
-      title: "YOLO12-Based Vehicle Detection",
-      tags: ["Python", "YOLO12", "Computer Vision"],
-      desc: "A detection system that finds vehicles in images and video using the YOLO12 model.",
+    "cancer-detection": {
+      title: "Cancer Detection Using Deep Learning",
+      tags: ["Python", "Deep Learning", "Medical Imaging"],
+      desc: "A deep learning project that analyzes cancer-related image data to develop an automated image classification system using machine learning techniques.",
       bullets: [
-        "Detects and localizes multiple vehicle types with bounding boxes and confidence scores.",
-        "Works across both static images and video streams.",
-        "Source code and setup instructions are available on GitHub."
+        "Analyzes cancer-related medical imaging datasets for automated classification.",
+        "Applies Python-based deep learning and machine learning techniques.",
+        "Source code and details are available on GitHub."
       ],
-      link: "https://github.com/RamSujith2006/YOLO12-Based-Vehicle-Detection",
+      link: "https://github.com/RamSujith2006/Cancer_Detection",
       linkLabel: "View on GitHub"
     },
-    malware: {
-      title: "Android Malware Detection",
-      tags: ["Python", "Machine Learning"],
-      desc: "A machine learning system that flags malicious Android apps, from data preparation to model evaluation.",
+    alzheimers: {
+      title: "Alzheimer's Disease Detection",
+      tags: ["Python", "TensorFlow", "DenseNet121", "Grad-CAM"],
+      desc: "A deep learning system that analyzes brain MRI images using DenseNet121 to classify Alzheimer's disease stages, with model evaluation and Grad-CAM visualization.",
       bullets: [
-        "End-to-end ML workflow covering data cleaning, feature preparation, training, and evaluation.",
-        "Classifies apps to help flag potentially malicious Android software.",
-        "Repository available on GitHub."
+        "Classifies Alzheimer's disease stages from brain MRI images using DenseNet121 in TensorFlow.",
+        "Includes model evaluation to assess classification performance.",
+        "Uses Grad-CAM visualization to highlight influential regions in MRI scans.",
+        "Source code and details are available on GitHub."
       ],
-      link: "https://github.com/RamSujith2006/Android-malware-detection",
+      link: "https://github.com/RamSujith2006/Alzheimers",
       linkLabel: "View on GitHub"
     },
-    covid19: {
-      title: "COVID-19 Dataset Analysis",
-      tags: ["Python", "Data Analysis"],
-      desc: "Cleaning and exploring a COVID-19 dataset to find trends and insights.",
+    wifi7: {
+      title: "Wi-Fi 7 Network Performance Analysis",
+      tags: ["Python", "Machine Learning", "Data Analysis"],
+      desc: "A data analysis project that explores Wi-Fi 7 network datasets to study wireless network performance, identify patterns, and generate meaningful insights.",
       bullets: [
-        "Handles data cleaning, transformation, and exploratory analysis in Python.",
-        "Surfaces meaningful trends and patterns from the dataset.",
-        "Repository available on GitHub."
+        "Explores Wi-Fi 7 datasets using Python data analysis techniques.",
+        "Studies wireless network performance metrics to identify key patterns.",
+        "Applies machine learning methods to generate actionable insights.",
+        "Source code and details are available on GitHub."
       ],
-      link: "https://github.com/RamSujith2006/covid-19-dataset",
+      link: "https://github.com/RamSujith2006/Wifi",
       linkLabel: "View on GitHub"
     }
   };
